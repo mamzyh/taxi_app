@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.page2"
+             Title="Ride Details">
+
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="20">
+            <!-- Start Location Entry -->
+            <Label Text="Start Location" FontSize="18" />
+            <Entry x:Name="txtStartLocation" Placeholder="Enter start location" />
+
+            <!-- Get Current Location Button -->
+            <Button Text="Get Current Location"
+                    FontSize="18"
+                    Clicked="btnGetLocation_Clicked" />
+
+            <!-- End Location Entry -->
+            <Label Text="End Location" FontSize="18" />
+            <Entry x:Name="txtEndLocation" Placeholder="Enter end location" />
+
+            <!-- Calculate Distance and Cost Button -->
+            <Button Text="Calculate Distance and Cost"
+                    FontSize="18"
+                    Clicked="btnCalculateDistanceCost_Clicked" />
+
+            <!-- Display Distance -->
+            <Label x:Name="lblDistance"
+                   Text="Distance: "
+                   FontSize="18" />
+
+            <!-- Display Cost -->
+            <Label x:Name="lblCost"
+                   Text="Cost: "
+                   FontSize="18" />
+
+            <!-- Ride Options -->
+            <Label Text="Choose Your Ride:" FontSize="18" FontAttributes="Bold" />
+
+            <Grid>
+                <!-- VIP Ride Button (Left Side) -->
+                <VerticalStackLayout HorizontalOptions="Start" VerticalOptions="Center" Spacing="10">
+                    <ImageButton x:Name="btnVipRide"
+                                 Source="vip_ride.png"
+                                 Aspect="AspectFill"
+                                 Clicked="btnVipRide_Clicked"
+                                 WidthRequest="100"
+                                 HeightRequest="100" />
+                    <Label Text="VIP" FontSize="16" HorizontalOptions="Center" />
+                    <Label x:Name="lblVipCost" Text="VIP Cost: £0.00" FontSize="14" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+
+                <!-- Standard Ride Button (Right Side) -->
+                <VerticalStackLayout HorizontalOptions="End" VerticalOptions="Center" Spacing="10">
+                    <ImageButton x:Name="btnStandardRide"
+                                 Source="standard_ride.jpg"
+                                 Aspect="AspectFit" 
+                                 Clicked="btnStandardRide_Clicked"
+                                 WidthRequest="100"
+                                 HeightRequest="100" />
+                    <Label Text="Standard" FontSize="16" HorizontalOptions="Center" />
+                    <Label x:Name="lblStandardCost" Text="Standard Cost: £0.00" FontSize="14" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- Pay Now Button -->
+            <Button Text="Pay Now"
+                    FontSize="18"
+                    BackgroundColor="#4CAF50" 
+                    TextColor="White"
+                    CornerRadius="10"
+                    Clicked="btnPayNow_Clicked" />
+
+            <!-- Back Button -->
+            <Button Text="Back to Main Page"
+                    Clicked="btnPreviousPage_Clicked"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"
+                    Margin="0,20,0,0" />
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.ProfilePage"
+             Title="Profile">
+
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="10">
+            <!-- Username -->
+            <Label Text="Username" FontSize="18" />
+            <Entry x:Name="txtUsername" Placeholder="Enter your username" />
+
+            <!-- Password -->
+            <Label Text="Password" FontSize="18" />
+            <Entry x:Name="txtPassword" Placeholder="Enter your password" IsPassword="True" />
+
+            <!-- Email -->
+            <Label Text="Email" FontSize="18" />
+            <Entry x:Name="txtEmail" Placeholder="Enter your email" />
+
+            <!-- Phone Number -->
+            <Label Text="Phone Number" FontSize="18" />
+            <Entry x:Name="txtPhone" Placeholder="Enter your phone number" />
+
+            <!-- Save Button -->
+            <Button Text="Save"
+                    FontSize="18"
+                    Clicked="btnSave_Clicked" />
+
+            <!-- Back Button -->
+            <Button Text="Back"
+                    FontSize="18"
+                    Clicked="btnBack_Clicked" />
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- Define the NavigationPage with a custom TitleView -->
+            <NavigationPage x:Key="AppNavigationPage">
+                <NavigationPage.TitleView>
+                    <StackLayout Orientation="Horizontal"
+                                 Margin="0,0,0,0"
+                                 Padding="0,0,40,0">
+                        <!-- Embedded Image -->
+                        <Image Source="unnamed.png"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Start"
+                               WidthRequest="30"
+                               HeightRequest="30" />
+                        <Label Text="School of Computing"
+                               HorizontalOptions="CenterAndExpand"
+                               VerticalOptions="CenterAndExpand"
+                               FontAttributes="Bold"
+                               FontSize="Medium"
+                               TextColor="White" />
+                        <!-- Remote Image -->
+                        <Image Source="https://pngimg.com/uploads/phone/phone_PNG48988.png"
+                               VerticalOptions="Center"
+                               HorizontalOptions="End"
+                               WidthRequest="30"
+                               HeightRequest="30" />
+                    </StackLayout>
+                </NavigationPage.TitleView>
+            </NavigationPage>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

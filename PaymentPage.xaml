@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.PaymentPage"
+             Title="Payment">
+
+    <StackLayout Padding="20" Spacing="20">
+        <!-- Payment Amount -->
+        <Label Text="Payment Amount" 
+               FontSize="18" 
+               FontAttributes="Bold" />
+        <Entry x:Name="txtAmount" 
+               Placeholder="Enter amount" 
+               Keyboard="Numeric" 
+               FontSize="18" />
+
+        <!-- Card Details -->
+        <Label Text="Card Number" 
+               FontSize="18" 
+               FontAttributes="Bold" />
+        <Entry x:Name="txtCardNumber" 
+               Placeholder="Card Number" 
+               Keyboard="Numeric" 
+               FontSize="18" />
+
+        <!-- Expiration and CVC in a Grid -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Expiration Date -->
+            <StackLayout Grid.Column="0">
+                <Label Text="Expiration Date (MM/YY)" 
+                       FontSize="18" 
+                       FontAttributes="Bold" />
+                <Entry x:Name="txtExpiry" 
+                       Placeholder="MM/YY" 
+                       FontSize="18" />
+            </StackLayout>
+
+            <!-- CVC -->
+            <StackLayout Grid.Column="1">
+                <Label Text="CVC" 
+                       FontSize="18" 
+                       FontAttributes="Bold" />
+                <Entry x:Name="txtCvc" 
+                       Placeholder="CVC" 
+                       Keyboard="Numeric" 
+                       FontSize="18" />
+            </StackLayout>
+        </Grid>
+
+        <!-- Pay Button -->
+        <Button Text="Pay Now"
+                FontSize="18"
+                BackgroundColor="#4CAF50" 
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="btnPay_Clicked" />
+
+        <!-- Back Button -->
+        <Button Text="Back"
+                FontSize="18"
+                BackgroundColor="#F44336" 
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="btnBack_Clicked" />
+
+        <!-- Payment Status -->
+        <Label x:Name="lblPaymentStatus"
+               Text=""
+               FontSize="18"
+               HorizontalOptions="Center" 
+               TextColor="#4CAF50" />
+    </StackLayout>
+</ContentPage>

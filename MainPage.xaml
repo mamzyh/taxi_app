@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.MainPage"
+             Title="Login">
+
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="10">
+            <!-- Username Entry -->
+            <Label Text="Username" FontSize="18" />
+            <Entry x:Name="txtUsername" Placeholder="Enter your username" />
+
+            <!-- Password Entry -->
+            <Label Text="Password" FontSize="18" />
+            <Entry x:Name="txtPassword" Placeholder="Enter your password" IsPassword="True" />
+
+            <!-- Log In Button -->
+            <Button Text="Log In"
+                    FontSize="18"
+                    Clicked="btnLogIn_Clicked" />
+
+            <!-- Forgot Password Button -->
+            <Button Text="Forgot Password?"
+                    FontSize="14"
+                    Clicked="btnForgotPassword_Clicked"
+                    HorizontalOptions="Center" />
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

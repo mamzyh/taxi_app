@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="taxi_app.CreateAccountPage"
+             Title="Create Account">
+    <ContentPage.Content>
+        <VerticalStackLayout
+            Spacing="15"
+            Padding="20">
+            
+            <!-- Username Entry -->
+            <Label Text="Username" FontSize="18" />
+            <Entry x:Name="txtUsername" Placeholder="Enter your username" />
+
+            <!-- Password Entry -->
+            <Label Text="Password" FontSize="18" />
+            <Entry x:Name="txtPassword" Placeholder="Enter your password" IsPassword="True" />
+
+            <!-- Confirm Password Entry -->
+            <Label Text="Confirm Password" FontSize="18" />
+            <Entry x:Name="txtConfirmPassword" Placeholder="Confirm your password" IsPassword="True" />
+
+            <!-- Create Account Button -->
+            <Button Text="Create Account"
+                    FontSize="18"
+                    Clicked="btnCreateAccount_Clicked" />
+
+            <!-- Back Button -->
+            <Button Text="Back"
+                    FontSize="18"
+                    Clicked="btnBack_Clicked" />
+        </VerticalStackLayout>
+    </ContentPage.Content>
+</ContentPage>
